@@ -1,0 +1,13 @@
+Final Answer
+
+The value of $ \omega $ that results in unbounded displacement is:
+
+$$
+\boxed{8}
+$$
+
+The displacement when $ \omega = 8 $ is:
+
+$$
+\boxed{\left( \frac{t}{8} + \frac{1}{128} \right) \sin 8t - \frac{t}{16} \cos 8t}
+$$

@@ -1,0 +1,1 @@
+Final Answer: \boxed{\mathbf{y}(t) = c_{1} e^{-2 t}\begin{bmatrix} 1 \\ 1 \\ -2 \end{bmatrix} + c_{2} e^{4 t}\begin{bmatrix} -\sin(2t) \\ \cos(2t) \\ \cos(2t) - \sin(2t) \end{bmatrix} + c_{3} e^{4 t}\begin{bmatrix} \cos(2t) \\ \sin(2t) \\ \sin(2t) + \cos(2t) \end{bmatrix}}

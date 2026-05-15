@@ -1,0 +1,25 @@
+\mathbf{y}=c_{1}\left[\begin{array}{r}
+0 \\
+-1 \\
+1
+\end{array}\right] e^{-2 t}+c_{2}\left(\left[\begin{array}{r}
+-1 \\
+1 \\
+0
+\end{array}\right] e^{-2 t}+\left[\begin{array}{r}
+0 \\
+-1 \\
+1
+\end{array}\right] t e^{-2 t}\right)+c_{3}\left(\left[\begin{array}{r}
+3 \\
+-2 \\
+0
+\end{array}\right] \frac{e^{-2 t}}{4}+\left[\begin{array}{r}
+-1 \\
+1 \\
+0
+\end{array}\right] t e^{-2 t}+\left[\begin{array}{r}
+0 \\
+-1 \\
+1
+\end{array}\right] \frac{t^{2} e^{-2 t}}{2}\right)

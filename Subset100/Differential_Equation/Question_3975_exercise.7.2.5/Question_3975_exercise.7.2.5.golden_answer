@@ -1,0 +1,1 @@
+$y=a_{0} \sum_{m=0}^{\infty}(-1)^{m}\left[\prod_{j=0}^{m-1} \frac{4 j+1}{2 j+1}\right] x^{2 m}+a_{1} \sum_{m=0}^{\infty}(-1)^{m}\left[\prod_{j=0}^{m-1}(4 j+3)\right] \frac{x^{2 m+1}}{2^{m} m !}$

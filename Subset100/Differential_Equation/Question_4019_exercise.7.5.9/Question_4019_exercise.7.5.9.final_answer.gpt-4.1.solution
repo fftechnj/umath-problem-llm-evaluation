@@ -1,0 +1,6 @@
+Final Answer: \boxed{
+\begin{aligned}
+y_1(x) &= 1 - \frac{1}{8} x^2 + \frac{5}{48} x^3 - \frac{129}{768} x^4 + \frac{1597}{3840} x^5 - \frac{129940}{92160} x^6 + \frac{984937}{161280} x^7 + \cdots \\[1.0em]
+y_2(x) &= x^{3/4} \left[1 - \frac{1}{176} x^2 + \frac{11}{1320} x^3 - \frac{303}{53504} x^4 + \frac{12938316}{809879680} x^5 - \frac{142339789}{2186675136} x^6 + \cdots \right]
+\end{aligned}
+}

@@ -1,0 +1,1 @@
+Let $X$ have density function $f_{X}(x)=(1 / 2) \sin (x)$ for $0<x<\pi$, otherwise $f_{X}(x)=0$. Let $Y=X^{2}$. Compute the density function $f_{Y}(y)$ for $Y$.

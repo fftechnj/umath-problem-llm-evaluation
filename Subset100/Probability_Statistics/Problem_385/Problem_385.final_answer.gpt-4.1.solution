@@ -1,0 +1,1 @@
+Final Answer: \boxed{\text{No, there does not exist a Cramer-Rao Lower Bound for estimating }\theta \text{ in the Uniform}(0,\theta)\text{ model because the support depends on }\theta.}

@@ -1,0 +1,14 @@
+Final Answer: \boxed{
+\mathbf{y}(t) =
+C_1 e^{6t} \begin{bmatrix} -1 \\ 3 \\ 6 \end{bmatrix}
++ C_2 \begin{bmatrix}
+14 \cos 2t - 5 \sin 2t \\
+13 \cos 2t \\
+-13 \cos 2t - 13 \sin 2t
+\end{bmatrix}
++ C_3 \begin{bmatrix}
+5 \cos 2t + 14 \sin 2t \\
+13 \sin 2t \\
+13 \cos 2t - 13 \sin 2t
+\end{bmatrix}
+}

@@ -1,0 +1,14 @@
+In $\mathbb{R}^{4}$ with the usual dot product, find an orthogonal basis for
+$$
+\operatorname{span}\left\{\left[\begin{array}{l}
+0 \\
+1 \\
+1 \\
+0
+\end{array}\right],\left[\begin{array}{c}
+3 \\
+0 \\
+2 \\
+-1
+\end{array}\right]\right\}
+$$

@@ -1,0 +1,5 @@
+Final Answer: \boxed{\begin{array}{l}
+\text{Local minima of } f(x)=\sec x \text{ are at } x=2k\pi, \ f(x)=1; \\
+\text{Local maxima of } f(x)=\sec x \text{ are at } x=(2k+1)\pi, \ f(x)=-1, \\
+\text{where } k \in \mathbb{Z}.
+\end{array}}

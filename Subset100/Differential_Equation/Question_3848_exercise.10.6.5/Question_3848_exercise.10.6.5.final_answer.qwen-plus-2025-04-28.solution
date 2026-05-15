@@ -1,0 +1,5 @@
+Final Answer
+
+$$
+\boxed{C_1 e^{-2t} \begin{bmatrix} 1 \\ 1 \\ -2 \end{bmatrix} + C_2 e^{4t} \begin{bmatrix} -\sin 2t \\ \cos 2t \\ \cos 2t - \sin 2t \end{bmatrix} + C_3 e^{4t} \begin{bmatrix} \cos 2t \\ \sin 2t \\ \cos 2t + \sin 2t \end{bmatrix}}
+$$

@@ -1,0 +1,1 @@
+Final Answer: \boxed{y = x e^{x} \left(c_1 + c_2 \int \frac{e^{x}}{x^{2}(x-1)}dx\right)}

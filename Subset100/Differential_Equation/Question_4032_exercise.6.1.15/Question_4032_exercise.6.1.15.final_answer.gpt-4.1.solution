@@ -1,0 +1,10 @@
+Final Answer: \boxed{
+\begin{aligned}
+&\text{The displacement is unbounded when}\ \omega = 8.\\[1.5ex]
+&\text{For}\ \omega = 8,\ \text{the displacement is}\\[1ex]
+&\hspace{1cm}
+x(t) = \frac{1}{128} \sin 8 t
+         - \frac{t}{16} \cos 8t
+         + \frac{t}{8} \sin 8t
+\end{aligned}
+}

@@ -1,0 +1,4 @@
+Final Answer:
+\[
+\boxed{y(x) = A \sum_{k=0}^{\infty} \left(-2\right)^{k} \frac{\left(\frac{1}{4}\right)_{k}}{\left(\frac{1}{2}\right)_{k}} x^{2k} + B \sum_{k=0}^{\infty} \left(-1\right)^{k} 2^{k} \frac{\left(\frac{3}{4}\right)_{k}}{k!} x^{2k+1}}
+\]

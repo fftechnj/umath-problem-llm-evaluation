@@ -1,0 +1,1 @@
+Final Answer: \boxed{f_{Y}(y) = \begin{cases} \frac{\sin(\sqrt{y})}{4\sqrt{y}} & 0 < y < \pi^2 \\ 0 & \text{otherwise} \end{cases}}

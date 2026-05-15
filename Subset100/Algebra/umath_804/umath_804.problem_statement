@@ -1,0 +1,7 @@
+Use the values of $f(x)$ listed in the table below to solve the equation $f^{-1}(x) = 5$ for $x$.
+
+| $x$ | $0$ | $1$ | $2$ | $3$ | $4$ | $5$ | $6$ | $7$ | $8$ |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| $f(x)$ | $8$ | $0$ | $7$ | $4$ | $2$ | $6$ | $5$ | $3$ | $9$ |
+
+To find the solution, we need to find the value of $x$ such that $f(x) = 5$.

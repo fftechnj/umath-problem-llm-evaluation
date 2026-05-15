@@ -1,0 +1,11 @@
+Recall the following double-angle formulas:
+
+1. $\sin\left(2 \cdot \theta\right) = 2 \cdot \sin\left(\theta\right) \cdot \cos\left(\theta\right)$
+2. $\cos\left(2 \cdot \theta\right) = 2 \cdot \cos\left(\theta\right)^2 - 1$
+3. $\cos\left(2 \cdot \theta\right) = 1 - 2 \cdot \sin\left(\theta\right)^2$
+
+From the formulae, find appropriate expressions for the following, in terms of $\sin\left(2 \cdot \theta\right)$ or $\cos\left(2 \cdot \theta\right)$:  
+[Note: your end answer may contain only one of them.]
+
+1. $\sin\left(\theta\right)^2$
+2. $\cos\left(\theta\right)^2$

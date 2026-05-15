@@ -1,0 +1,6 @@
+Final Answer: \boxed{
+f_Y(y) = \begin{cases}
+\displaystyle\frac{1}{4} \frac{\sin(\sqrt{y})}{\sqrt{y}}, & 0 < y < \pi^2 \\[2ex]
+0, & \text{otherwise}
+\end{cases}
+}

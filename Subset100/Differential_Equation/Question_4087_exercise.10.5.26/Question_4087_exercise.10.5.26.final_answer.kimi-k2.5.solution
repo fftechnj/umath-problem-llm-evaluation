@@ -1,0 +1,1 @@
+Final Answer: \boxed{\mathbf{y}(t) = c_1 e^{-2t} \begin{pmatrix} 0 \\ 1 \\ -1 \end{pmatrix} + c_2 e^{-2t} \begin{pmatrix} 1 \\ t \\ -1-t \end{pmatrix} + c_3 e^{-2t} \begin{pmatrix} 1+4t \\ 2t^2 \\ -2-4t-2t^2 \end{pmatrix}}

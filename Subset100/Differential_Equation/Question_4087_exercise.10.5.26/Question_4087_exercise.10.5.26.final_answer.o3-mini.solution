@@ -1,0 +1,1 @@
+Final Answer: \boxed{\mathbf{y}(t)=e^{-2t}\left[c_1\begin{pmatrix}0\\1\\-1\end{pmatrix}+c_2\left(\begin{pmatrix}1\\0\\-1\end{pmatrix}+t\begin{pmatrix}0\\1\\-1\end{pmatrix}\right)+c_3\left(\begin{pmatrix}\frac{1}{4}\\0\\-\frac{1}{2}\end{pmatrix}+t\begin{pmatrix}1\\0\\-1\end{pmatrix}+\frac{t^2}{2}\begin{pmatrix}0\\1\\-1\end{pmatrix}\right)\right]}.

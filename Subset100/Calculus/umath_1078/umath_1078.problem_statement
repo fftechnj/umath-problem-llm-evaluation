@@ -1,0 +1,4 @@
+Compute the integral:
+$$
+\int x \cdot \arctan(2 \cdot x)^2 \, dx
+$$

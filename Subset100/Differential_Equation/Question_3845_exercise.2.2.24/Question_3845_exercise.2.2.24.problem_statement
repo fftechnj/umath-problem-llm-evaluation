@@ -1,0 +1,1 @@
+Solve the equation $y^{\prime}=\frac{\left(1+y^{2}\right)}{\left(1+x^{2}\right)}$ explicitly. Hint: Use the identity $\tan (A+B)=\frac{\tan A+\tan B}{1-\tan A \tan B}$.

@@ -1,0 +1,6 @@
+Final Answer: \boxed{\mathbf y(t)
+=C_1e^{-2t}\begin{pmatrix}-1\\-1\\2\end{pmatrix}
++ C_2\,e^{4t}\Bigl[\begin{pmatrix}1\\1\\2\end{pmatrix}\cos2t
+-\begin{pmatrix}1\\-1\\0\end{pmatrix}\sin2t\Bigr]
++ C_3\,e^{4t}\Bigl[\begin{pmatrix}1\\1\\2\end{pmatrix}\sin2t
++\begin{pmatrix}1\\-1\\0\end{pmatrix}\cos2t\Bigr]}.

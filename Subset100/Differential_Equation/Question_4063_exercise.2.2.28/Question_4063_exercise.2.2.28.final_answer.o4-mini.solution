@@ -1,0 +1,1 @@
+Final Answer: \boxed{P(t)=\frac{P_{0}e^{at}}{1+\alpha P_{0}\bigl(e^{at}-1\bigr)},\quad \lim_{t\to\infty}P(t)=\frac{1}{\alpha}}

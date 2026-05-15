@@ -1,0 +1,5 @@
+Final Answer
+
+$$
+\boxed{y(x) = a_0 \sum_{m=0}^\infty (-1)^m (2m + 1) x^{2m} + a_1 \sum_{m=0}^\infty (-1)^m (m + 1) x^{2m + 1}}
+$$

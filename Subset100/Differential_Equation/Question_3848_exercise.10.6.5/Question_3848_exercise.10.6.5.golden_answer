@@ -1,0 +1,13 @@
+$\mathbf{y}=c_{1}\left[\begin{array}{c}
+-1 \\
+-1 \\
+2
+\end{array}\right] e^{-2 t}+c_{2} e^{4 t}\left[\begin{array}{c}
+\cos 2 t-\sin 2 t \\
+\cos 2 t+\sin 2 t \\
+2 \cos 2 t
+\end{array}\right]+c_{3} e^{4 t}\left[\begin{array}{c}
+\sin 2 t+\cos 2 t \\
+\sin 2 t-\cos 2 t \\
+2 \sin 2 t
+\end{array}\right]$

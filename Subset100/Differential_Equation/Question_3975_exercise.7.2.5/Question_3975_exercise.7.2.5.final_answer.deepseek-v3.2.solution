@@ -1,0 +1,1 @@
+Final Answer: \boxed{y(x) = a_0 \sum_{m=0}^{\infty} \frac{(-2)^m \left(\frac14\right)_m}{\left(\frac12\right)_m} x^{2m} + a_1 x \sum_{m=0}^{\infty} \frac{(-2)^m \left(\frac34\right)_m}{m!} x^{2m}}}

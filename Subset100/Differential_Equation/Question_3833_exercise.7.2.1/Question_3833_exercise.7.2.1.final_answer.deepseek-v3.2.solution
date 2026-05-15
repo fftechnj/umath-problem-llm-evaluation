@@ -1,0 +1,1 @@
+Final Answer: \boxed{y(x) = a_0 \sum_{k=0}^{\infty} (-1)^k (2k+1) x^{2k} + a_1 \sum_{k=0}^{\infty} (-1)^k (k+1) x^{2k+1}}

@@ -1,0 +1,1 @@
+Final Answer: \boxed{\mathbf{y}(t) = c_1 e^{-2t} \begin{bmatrix} 1 \\ 5 \\ -10 \end{bmatrix} + e^{4t} \left( \begin{bmatrix} c_2 \\ -\frac{1}{2}c_2 + \frac{1}{2}c_3 \\ c_2 \end{bmatrix} \cos 2t + \begin{bmatrix} c_3 \\ -\frac{1}{2}c_3 - \frac{1}{2}c_2 \\ c_3 \end{bmatrix} \sin 2t \right)}

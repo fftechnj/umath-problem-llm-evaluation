@@ -1,0 +1,9 @@
+Final Answer**
+The displacement becomes unbounded when:
+\[
+\omega = \boxed{8}
+\]
+For \( \omega = 8 \), the displacement is:
+\[
+x(t) = \boxed{\frac{1}{128} \sin 8 t + t \left( -\frac{1}{16} \cos 8 t + \frac{1}{8} \sin 8 t \right)}
+\]

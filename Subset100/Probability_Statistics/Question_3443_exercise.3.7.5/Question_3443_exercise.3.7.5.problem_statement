@@ -1,0 +1,1 @@
+Suppose we are told only that $P(X>x)=1 / x^{2}$ for $x \geq 1$, and $P(X>x)=1$ for $x<1$, but we are not told if $X$ is discrete or continuous or neither. Compute $E(X)$.

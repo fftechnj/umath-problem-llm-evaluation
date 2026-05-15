@@ -1,0 +1,14 @@
+Final Answer: \boxed{
+\mathbf{y}(t)
+=e^{-2t}\Bigl[
+C_{1}
+\begin{pmatrix}0\\1\\-1\end{pmatrix}
++
+C_{2}\Bigl(\begin{pmatrix}1\\0\\-1\end{pmatrix}
++ t\begin{pmatrix}0\\1\\-1\end{pmatrix}\Bigr)
++
+C_{3}\Bigl(\begin{pmatrix}\tfrac14\\0\\-\tfrac12\end{pmatrix}
++ t\begin{pmatrix}1\\0\\-1\end{pmatrix}
++ \tfrac{t^{2}}{2}\begin{pmatrix}0\\1\\-1\end{pmatrix}\Bigr)
+\Bigr]
+}

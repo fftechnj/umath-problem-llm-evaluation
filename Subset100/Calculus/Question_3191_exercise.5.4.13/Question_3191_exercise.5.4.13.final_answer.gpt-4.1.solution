@@ -1,0 +1,4 @@
+Final Answer: \boxed{\begin{array}{l}
+\text{The function } y = x + \frac{1}{x} \text{ is concave upward for } x > 0,\\
+\text{and concave downward for } x < 0.
+\end{array}}

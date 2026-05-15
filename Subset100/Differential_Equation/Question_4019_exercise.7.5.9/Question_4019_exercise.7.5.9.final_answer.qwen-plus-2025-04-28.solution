@@ -1,0 +1,6 @@
+Final Answer:  
+For the Frobenius solution corresponding to $ r = 0 $, the coefficients are:
+
+$$
+\boxed{a_0 = 1, \quad a_1 = 0, \quad a_2 = -\frac{1}{14}, \quad a_3 = \frac{1}{105}, \quad a_4 = -\frac{1}{3640}, \quad a_5 = -\frac{23}{54600}, \quad a_6 = \frac{71}{622440}, \quad a_7 = \frac{683}{39939900}}
+$$

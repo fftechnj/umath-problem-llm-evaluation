@@ -1,0 +1,10 @@
+Final Answer: \boxed{
+A = \begin{pmatrix}
+1 & -1 \\
+1 & -1 \\
+\end{pmatrix}, \quad
+B = \begin{pmatrix}
+1 & 1 \\
+1 & 1 \\
+\end{pmatrix}
+}

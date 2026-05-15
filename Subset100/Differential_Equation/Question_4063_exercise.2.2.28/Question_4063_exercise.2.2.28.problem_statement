@@ -1,0 +1,1 @@
+The population $P=P(t)$ of a species satisfies the logistic equation: $P^{\prime}=a P(1-\alpha P)$ and $P(0)=P_{0}>0$. Find $P$ for $t>0$, and find $\lim _{t \rightarrow \infty} P(t)$.

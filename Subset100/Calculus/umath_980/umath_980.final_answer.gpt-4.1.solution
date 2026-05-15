@@ -1,0 +1,4 @@
+Final Answer: \boxed{\begin{aligned}
+&\text{Radius of convergence:}\quad R = \infty \\
+&\text{Sum:}\quad S(x) = e^{x} \left( \frac{1}{x} - \frac{2}{x^2} + \frac{2}{x^3} \right ) - \frac{2}{x^3}
+\end{aligned}}

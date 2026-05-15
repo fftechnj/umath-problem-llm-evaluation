@@ -1,0 +1,1 @@
+Final Answer: \boxed{\text{Yes, the mean height of team } A \text{ is necessarily larger than the mean height of team } B. \text{ This follows because summing the inequalities } a_i > b_{\sigma(i)} \text{ yields } \sum a_i > \sum b_i, \text{ implying the means satisfy } \bar{a} > \bar{b}.}

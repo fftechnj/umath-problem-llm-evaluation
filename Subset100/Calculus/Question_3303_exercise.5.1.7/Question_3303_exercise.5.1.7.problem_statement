@@ -1,0 +1,2 @@
+Calculate the line integral $\int_{C} \mathbf{f} \cdot d \mathbf{r}$ for the given vector field $\mathbf{f}(x, y)$ and curve $C$.
+$\mathbf{f}(x, y)=y \mathbf{i}-x \mathbf{j} ; \quad C: x=\cos t, y=\sin t, 0 \leq t \leq 2 \pi$

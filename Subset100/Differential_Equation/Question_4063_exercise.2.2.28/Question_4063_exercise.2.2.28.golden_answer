@@ -1,0 +1,1 @@
+$P=\frac{P_{0}}{\alpha P_{0}+\left(1-\alpha P_{0}\right) e^{-a t}} ; \lim _{t \rightarrow \infty} P(t)=1 / \alpha$

@@ -1,0 +1,1 @@
+Final Answer: \boxed{P(t) = \frac{P_0 e^{a t}}{1 + \alpha P_0 (e^{a t} - 1)},\quad \lim_{t \to \infty} P(t) = \frac{1}{\alpha}}

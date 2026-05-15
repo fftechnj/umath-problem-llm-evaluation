@@ -1,0 +1,2 @@
+The hazard rate function for a continuous random variable $X$ is defined as $h(x) = \\frac{f(x)}{1-F(x)}$, where $f(\\cdot)$ and $F(\\cdot)$ are the probability density
+  function and cumulative distribution function of $X$ respectively. Now you are given $h(x) = 2e^{x} + 1, x>0$. Find $P(X>1)$.

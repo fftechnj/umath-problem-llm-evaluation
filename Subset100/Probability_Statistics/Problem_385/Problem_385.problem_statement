@@ -1,0 +1,1 @@
+Let $X$ be a single observation from ${\\rm Unifrom}(0,\\theta)$ with density $f(x|\\theta)=1/\\theta I(0<x<\\theta)$, where $\\theta>0$. Does there exist Cramer-Rao Lower Bound for estimating $\\theta$?

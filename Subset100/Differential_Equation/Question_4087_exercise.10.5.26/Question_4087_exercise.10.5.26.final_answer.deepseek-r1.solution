@@ -1,0 +1,4 @@
+Final Answer:  
+\[
+\boxed{\mathbf{y}(t) = e^{-2t} \left( \begin{bmatrix} -2C_2 + C_3 \\ -C_1 + C_2 \\ C_1 + C_2 \end{bmatrix} + t \begin{bmatrix} -4C_3 \\ -2C_2 + 2C_3 \\ 2C_2 + 2C_3 \end{bmatrix} + t^2 \begin{bmatrix} 0 \\ -2C_3 \\ 2C_3 \end{bmatrix} \right)}
+\]

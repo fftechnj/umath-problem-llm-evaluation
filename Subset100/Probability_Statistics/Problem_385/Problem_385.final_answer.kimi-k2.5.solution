@@ -1,0 +1,1 @@
+Final Answer: \boxed{\text{No, the Cramér-Rao Lower Bound does not exist because the support of the distribution depends on the parameter } \theta, \text{ violating the regularity conditions.}}

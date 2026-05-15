@@ -1,0 +1,1 @@
+Final Answer: \boxed{I = \frac{x^2 \arctan(2x)^2}{2} - 2 \int \frac{x^2 \arctan(2x)}{1 + 4x^2} \, dx}

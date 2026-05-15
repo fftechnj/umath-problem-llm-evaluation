@@ -1,0 +1,5 @@
+Let $X$ be one observation from the pdf
+	\\[
+	f(x|\\theta) = \\left(\\frac{\\theta}{2}\\right)^{|x|}(1-\\theta)^{1-|x|}, \\quad x=-1, 0, 1; \\ \\ 0\\le \\theta \\le 1.
+	\\]
+	Is $X$ a complete statistic?

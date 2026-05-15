@@ -1,0 +1,2 @@
+Let $X_k$ be the time elapsed between the $(k-1)^{\\rm th}$ accident and the $k^{\\rm th}$ accident. Suppose $X_1, X_2, \\ldots $ are independent of each other. You use
+    the exponential distribution with probability density function $f(t) = 0.4e^{-0.4t}$, $t>0$ measured in minutes to model $X_k$. What is the probability of at least two accidents happening in a five-minute period?

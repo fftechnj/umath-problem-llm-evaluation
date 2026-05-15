@@ -1,0 +1,1 @@
+Let $\\alpha$ and $\\beta$ be positive constant. If $\\lim\\limits_{x\\to 0}\\displaystyle{\\frac{1}{\\alpha-\\cos{ x}}\\ \\int_0^x\\frac{2t}{\\sqrt{\\beta+t^2}}\\,dt=1}$, determine the values of $\\alpha$ and $\\beta$.

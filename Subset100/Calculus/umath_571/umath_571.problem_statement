@@ -1,0 +1,7 @@
+The following polynomial functions are given:
+
+$f(x) = x^5 + x^4 + x + 11$
+
+$g(x) = x^3 + x^2 - 10$
+
+What is the value of $\frac{ f'(2) }{ g'(-2) }$?

@@ -1,0 +1,9 @@
+Final Answer:
+\[
+\boxed{1 + \sum_{n=1}^{\infty} (-1)^n \frac{2n + 1}{(2n)!} x^{2n}}
+\]
+
+Alternatively, the first few terms of the series are:
+\[
+\boxed{1 - \frac{3}{2}x^2 + \frac{5}{24}x^4 - \frac{7}{720}x^6 + \cdots}
+\]

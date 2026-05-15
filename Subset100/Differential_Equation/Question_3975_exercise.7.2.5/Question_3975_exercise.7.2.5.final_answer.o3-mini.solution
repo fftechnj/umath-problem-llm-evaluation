@@ -1,0 +1,1 @@
+Final Answer: \boxed{y(x) = a_0\left[1 - x^2 + \frac{5}{3}x^4 - 3x^6 + \frac{39}{7}x^8 - \cdots\right] + a_1\left[x - \frac{3}{2}x^3 + \frac{21}{8}x^5 - \frac{77}{16}x^7 + \frac{1155}{128}x^9 - \cdots\right]}

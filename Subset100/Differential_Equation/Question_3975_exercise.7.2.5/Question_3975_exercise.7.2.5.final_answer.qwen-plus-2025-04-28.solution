@@ -1,0 +1,5 @@
+Final Answer
+
+$$
+\boxed{y(x) = a_0 \sum_{m=0}^\infty \frac{(-1)^m \prod_{j=1}^m (4j - 3)}{\prod_{j=1}^m (2j - 1)} x^{2m} + a_1 \sum_{m=0}^\infty \frac{(-1)^m \prod_{j=1}^m (4j - 1)}{2^m m!} x^{2m + 1}}
+$$

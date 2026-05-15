@@ -1,0 +1,11 @@
+Final Answer
+
+$$
+\boxed{
+f_Y(y) = 
+\begin{cases}
+\displaystyle \frac{\sin\left(\sqrt{y}\right)}{4\sqrt{y}} & \text{if } 0 < y < \pi^2, \\
+0 & \text{otherwise}.
+\end{cases}
+}
+$$
